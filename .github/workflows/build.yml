@@ -1,0 +1,35 @@
+# Builds every example document and reads the PDFs the way an applicant
+# tracking system does. The PDFs are attached to each run as an artifact.
+name: Build and ATS check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install checking tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends make poppler-utils python3 python3-pip
+          pip3 install --break-system-packages pdfminer.six pymupdf || echo "pip failed; ats-check will use pdftotext only"
+
+      - name: Build PDFs
+        run: make all
+
+      - name: ATS check
+        run: python3 tools/ats-check.py --strict --ascii build/cv-en.pdf build/letter-en.pdf build/cv-nl.pdf build/brief-nl.pdf
+
+      - name: Content check
+        run: python3 tools/cv-lint.py --strict --ascii src/en/cv.tex src/nl/cv.tex
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdfs
+          path: build/*.pdf

@@ -1,0 +1,66 @@
+% Copyright (C) 2026 Tobe Thieren
+%
+% This work may be distributed and/or modified under the conditions of the
+% LaTeX Project Public License, version 1.3c or any later version.
+% The latest version of this license is in:
+%   https://www.latex-project.org/lppl.txt
+% and version 1.3c or later is part of all distributions of LaTeX
+% version 2008-05-04 or later.
+%
+% This work has the LPPL maintenance status `maintained'.
+%
+% The Current Maintainer of this work is:
+%   Tobe Thieren
+%
+% This work is part of the Open CV Template for LaTeX.
+% The complete list of files is given in manifest.txt.
+
+% type=letter gives the cover-letter layout with the same header, fonts and
+% colours as the CV. It hides the photo; add photo=true to show it.
+\documentclass[lang=en, type=letter, accent=navy]{../shared/opencv}
+
+\input{profile}
+
+\recipient{Ms Jana Willems\\
+  Talent Acquisition\\
+  Helios Grid Systems\\
+  Quay Street 21\\
+  2000 Antwerp}
+\letterplace{Antwerp}
+% \letterdate{11 December 2026}   % default: today's date
+\subject{Application for Power Systems Engineer (ref.\ PSE-2026-14)}
+\enclosure{Curriculum vitae}
+% \signature{../../assets/images/signature.png}   % optional scanned signature
+
+\begin{document}
+
+\makeletterheader
+
+\opening{Dear Ms Willems,}
+
+Your vacancy for a Power Systems Engineer asks for someone who can carry grid
+connection studies for wind and battery projects from the first load flow to
+acceptance by the grid operator. That is the work I have been doing at Voltera
+Grid Solutions since 2023, and I would like to do it on the scale
+of your storage and offshore portfolio.
+
+You ask for experience with protection studies in PowerFactory. At Voltera I
+designed the protection schemes for 14 medium-voltage substation retrofits.
+To speed up the studies behind them, I wrote a Python toolchain around the
+PowerFactory API that brings a full short-circuit and load-flow study from three
+days down to half a day. The team now uses it on every new project.
+
+The vacancy also mentions commissioning. I led the commissioning of three
+battery storage sites of 4 to 20\,MWh, from relay testing and SCADA signal checks to the final
+acceptance test, so I know what happens when a design meets a real installation.
+My master's thesis on grid-forming inverter control, validated on a 15\,kW
+hardware-in-the-loop bench, adds the background for the grid-forming
+requirements that system operators are now writing into their connection codes.
+
+I would welcome a conversation about how I can contribute to your grid
+connection projects. I am available for an interview from January and can start
+after my notice period.
+
+\closing{Kind regards,}
+
+\end{document}

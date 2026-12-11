@@ -1,0 +1,55 @@
+% Copyright (C) 2026 Tobe Thieren
+%
+% This work may be distributed and/or modified under the conditions of the
+% LaTeX Project Public License, version 1.3c or any later version.
+% The latest version of this license is in:
+%   https://www.latex-project.org/lppl.txt
+% and version 1.3c or later is part of all distributions of LaTeX
+% version 2008-05-04 or later.
+%
+% This work has the LPPL maintenance status `maintained'.
+%
+% The Current Maintainer of this work is:
+%   Tobe Thieren
+%
+% This work is part of the Open CV Template for LaTeX.
+% The complete list of files is given in manifest.txt.
+%
+% opencv-nl.def -- Dutch strings and Dutch command names (loaded by lang=nl).
+% The English commands keep working as well.
+
+\def\opencv@str@cv{Curriculum vitae}
+\def\opencv@str@letter{Motivatiebrief}
+\def\opencv@str@enclosure{Bijlage}
+\renewcommand*\opencv@today{\today}% babel: "11 december 2026"
+
+% persoonsgegevens
+\NewCommandCopy\naam\name
+\NewCommandCopy\foto\photo
+\NewCommandCopy\trefwoorden\keywords
+\NewCommandCopy\contactgegevens\contact
+\NewCommandCopy\telefoon\phone
+\NewCommandCopy\locatie\location
+\NewCommandCopy\adres\location
+\NewCommandCopy\infos\details
+\NewCommandCopy\cvinstellingen\cvsetup
+\NewCommandCopy\maakcvheader\makecvheader
+
+% cv-onderdelen
+\NewCommandCopy\cvsectie\cvsection
+\NewCommandCopy\cvblok\cventry
+\NewCommandCopy\cvregel\cvitem
+\NewCommandCopy\cvsamenvatting\cvsummary
+
+% motivatiebrief
+\NewCommandCopy\maakbriefheader\makeletterheader
+\NewCommandCopy\ontvanger\recipient
+\NewCommandCopy\onderwerp\subject
+\NewCommandCopy\plaats\letterplace
+\NewCommandCopy\briefdatum\letterdate
+\NewCommandCopy\handtekening\signature
+\NewCommandCopy\bijlage\enclosure
+\NewCommandCopy\aanhef\opening
+\NewCommandCopy\afsluiting\closing
+
+\endinput

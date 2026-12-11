@@ -1,0 +1,67 @@
+% Copyright (C) 2026 Tobe Thieren
+%
+% This work may be distributed and/or modified under the conditions of the
+% LaTeX Project Public License, version 1.3c or any later version.
+% The latest version of this license is in:
+%   https://www.latex-project.org/lppl.txt
+% and version 1.3c or later is part of all distributions of LaTeX
+% version 2008-05-04 or later.
+%
+% This work has the LPPL maintenance status `maintained'.
+%
+% The Current Maintainer of this work is:
+%   Tobe Thieren
+%
+% This work is part of the Open CV Template for LaTeX.
+% The complete list of files is given in manifest.txt.
+
+% type=letter geeft de briefopmaak, met dezelfde hoofding, lettertypes en
+% kleuren als het cv. De foto staat uit; zet photo=true om hem te tonen.
+\documentclass[lang=nl, type=letter, accent=navy]{../shared/opencv}
+
+\input{profiel}
+
+\ontvanger{Mevrouw Jana Willems\\
+  Talent Acquisition\\
+  Helios Grid Systems\\
+  Kaaistraat 21\\
+  2000 Antwerpen}
+\plaats{Antwerpen}
+% \briefdatum{11 december 2026}   % standaard: de datum van vandaag
+\onderwerp{Sollicitatie Power Systems Engineer (ref.\ PSE-2026-14)}
+\bijlage{Curriculum vitae}
+% \handtekening{../../assets/images/handtekening.png}   % optionele handtekening
+
+\begin{document}
+
+\maakbriefheader
+
+\aanhef{Geachte mevrouw Willems,}
+
+In uw vacature voor Power Systems Engineer zoekt u iemand die
+netaansluitingsstudies voor wind- en batterijprojecten kan trekken, van de
+eerste loadflow tot de oplevering aan de netbeheerder. Dat werk doe ik sinds
+2023 bij Voltera Grid Solutions, en ik wil het graag doen op de schaal van uw
+portefeuille in opslag en offshore wind.
+
+U vraagt ervaring met beveiligingsstudies in PowerFactory. Bij Voltera ontwierp
+ik de beveiliging voor 14 renovaties van middenspanningsonderstations. Om de
+studies daarachter te versnellen, schreef ik een Python-toolchain rond de
+PowerFactory-API die een volledige kortsluit- en loadflowstudie terugbrengt van
+drie dagen naar een halve dag. Het team gebruikt die nu bij elk nieuw project.
+
+De vacature vermeldt ook indienststelling. Ik leidde de indienststelling van
+drie batterijopslagsites van 4 tot 20\,MWh, van relaistesten en SCADA-controles
+tot de eindoplevering. Ik weet dus wat er gebeurt wanneer een ontwerp een echte
+installatie tegenkomt. Mijn masterproef over grid-forming omvormerregeling,
+gevalideerd op een hardware-in-the-loop-opstelling van 15\,kW, geeft me de
+achtergrond voor de grid-forming eisen die netbeheerders nu in hun
+aansluitvoorwaarden opnemen.
+
+Graag licht ik in een gesprek toe hoe ik kan bijdragen aan uw
+netaansluitingsprojecten. Ik ben vanaf januari beschikbaar voor een gesprek en
+kan starten na mijn opzegtermijn.
+
+\afsluiting{Met vriendelijke groet,}
+
+\end{document}

@@ -10,37 +10,51 @@ Root files
 README.md
 LICENSE
 Makefile
+build.ps1
 manifest.txt
 
-LaTeX source files
-------------------
-src/shared/cv-core.tex
-src/shared/cv-style-en.tex
-src/shared/cv-style-nl.tex
+LaTeX class files
+-----------------
+src/shared/opencv.cls
+src/shared/opencv-nl.def
+src/shared/opencv-icons.tex   (generated; contains Font Awesome Free icon
+                               outlines, see the third-party notice below)
 
-src/en/main.tex
-src/en/section_education.tex
-src/en/section_experience.tex
-src/en/section_hobbies.tex
-src/en/section_languages.tex
-src/en/section_references.tex
-src/en/section_skills.tex
-src/en/section_summary.tex
-src/en/section_volunteerwork.tex
+Example documents
+-----------------
+src/en/profile.tex
+src/en/cv.tex
+src/en/letter.tex
+src/en/sections/experience.tex
+src/en/sections/education.tex
+src/en/sections/skills.tex
+src/en/sections/projects.tex
+src/en/sections/other.tex
 
-src/nl/main.tex
-src/nl/sectie_ervaring.tex
-src/nl/sectie_opleiding.tex
-src/nl/sectie_referenties.tex
-src/nl/sectie_samenvatting.tex
-src/nl/sectie_talen.tex
-src/nl/sectie_vaardigheden.tex
-src/nl/sectie_vrijetijdsbesteding.tex
-src/nl/sectie_vrijwilligerswerk.tex
+src/nl/profiel.tex
+src/nl/cv.tex
+src/nl/brief.tex
+src/nl/secties/ervaring.tex
+src/nl/secties/opleiding.tex
+src/nl/secties/vaardigheden.tex
+src/nl/secties/projecten.tex
+src/nl/secties/overige.tex
 
-Assets
-------
-Any asset files in assets/ are part of the Work only if they are original
-files created by the copyright holder and intended for distribution under LPPL.
-Third-party assets, if any, are excluded from the Work unless explicitly stated
-otherwise in their own file headers or accompanying license information.
+Tools and documentation
+-----------------------
+tools/ats-check.py
+tools/cv-lint.py
+tools/make-icons.py
+tools/example-vacancy.txt
+docs/cv-guide.md
+.github/workflows/build.yml
+
+Third-party material (not part of the Work)
+-------------------------------------------
+assets/fonts/*.otf          Source Sans Pro, (C) Adobe, SIL Open Font License
+                            1.1; see assets/fonts/LICENSE.txt.
+Icon outlines in            Font Awesome Free 5, (C) Fonticons, Inc.,
+src/shared/opencv-icons.tex CC BY 4.0 (https://fontawesome.com/license/free).
+
+Other assets in assets/ are part of the Work only if they are original files
+created by the copyright holder and intended for distribution under LPPL.

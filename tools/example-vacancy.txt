@@ -1,0 +1,23 @@
+Power Systems Engineer (ref. PSE-2026-14)
+Helios Grid Systems, Antwerp (fictional example vacancy)
+
+Helios Grid Systems develops and connects battery storage and offshore wind
+projects across the Benelux. We are looking for a Power Systems Engineer to
+join our grid integration team.
+
+What you will do
+- Carry out load-flow, short-circuit and protection coordination studies in
+  DIgSILENT PowerFactory for battery storage and wind projects.
+- Prepare grid connection applications and grid code compliance studies for
+  the transmission and distribution system operators.
+- Specify protection relays and IEC 61850 substation automation.
+- Support commissioning and the final acceptance tests on site.
+- Automate recurring studies with Python.
+
+What you bring
+- A master's degree in electrical engineering or energy engineering.
+- At least three years of experience with power system studies.
+- Experience with PowerFactory, PSS/E or ETAP.
+- Knowledge of grid-forming inverters and EU network codes (RfG) is a plus.
+- Fluent in Dutch and English; French is an asset.
+- Driving licence B.

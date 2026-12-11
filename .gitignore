@@ -4,5 +4,6 @@
 *.fls
 *.log
 *.out
-main.pdf
 *.synctex.gz
+*.xdv
+__pycache__/
