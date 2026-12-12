@@ -42,7 +42,7 @@ if hasattr(sys.stdout, "reconfigure"):
         pass
 
 # ------------------------------------------------------------- word lists --
-# Openings that describe a duty instead of an achievement (Harvard, MIT).
+# Openings that describe a duty instead of an achievement (Boston University, MIT).
 WEAK_OPENINGS = [
     # English
     "responsible for", "responsibilities included", "duties included",

@@ -199,7 +199,7 @@ points of interview chance ([Sterkens et al., 2023](https://doi.org/10.1371/jour
 length and structure in Europe, personal details per country, how to write
 bullet points as an engineer, how to show who you are without adjectives,
 skills and languages, and how to write a cover letter that adds to the CV.
-Each claim links to its source, and European field experiments (Belgium,
+Each claim links to its source, and European experiments (Belgium,
 Germany, Sweden, Norway) are preferred over American surveys.
 
 ## Project structure
@@ -227,7 +227,9 @@ Germany, Sweden, Norway) are preferred over American surveys.
 ## Moving from version 1
 
 Version 2 replaces the macro files with one class. The content of your
-sections carries over; the commands change as follows.
+sections carries over; the commands change as follows. If you still need
+version 1, it is in the history:
+[commit 94bafe8](https://github.com/tobethieren/open-cv-template/tree/94bafe8).
 
 | Version 1 | Version 2 |
 |---|---|

@@ -55,11 +55,12 @@ to decide whether a CV deserved more attention, and 96.6% said the layout
 influences that decision
 ([Jobseeker HR trends 2026](https://www.jobseeker.com/nl/cv/artikelen/recruitment-hr-trends)).
 An eye-tracking study by Ladders (US, 2018) found an average first scan of 7.4
-seconds. Recruiters looked at name, current title and employer, dates,
-previous roles and education. CVs with a simple layout, clear headings, bold
-job titles and bulleted achievements held attention; cluttered layouts,
-multiple columns and long sentences did worse
-([Ladders study](https://www.bu.edu/com/files/2018/10/TheLadders-EyeTracking-StudyC2.pdf)).
+seconds. CVs with a simple layout, clear headings, a short overview at the
+top, bold job titles and bulleted achievements held attention longest.
+Cluttered layouts with long sentences, multiple columns and very little white
+space did worst ([Ladders, press release](https://onrec.com/node/118330)). So
+a dense page is fine, a crammed one is not: cut content before you cut the
+space between entries.
 
 So put the things a recruiter scans for where the eye lands first:
 
@@ -67,11 +68,13 @@ So put the things a recruiter scans for where the eye lands first:
 - job title, employer and dates on one line per role;
 - the strongest, most recent experience first.
 
-**Conventional beats striking.** In a Norwegian study, the same candidates'
-CVs were rated in a formal, a pastel-coloured and a "creative" layout. The
-formal version had roughly twice the interview chance of the creative one
+**Conventional beats striking.** In a Norwegian study, the CVs of twelve
+candidates for one real job were rated in three layouts with the same content:
+formal, on pastel paper, and "creative". The formal version had almost twice
+the interview chance of the creative one
 ([BI Norwegian Business School](https://partner.sciencenorway.no/bi-forskningno-job/thumbs-down-for-creative-rsums/1374873),
-reporting Arnulf, Tegner and Larssen, 2010; a small study). A CV looks clean
+reporting Arnulf, Tegner and Larssen, 2010; 90 raters, half of them students).
+A CV looks clean
 when its parts are grouped and aligned, not when it has more decoration. This
 template follows a few rules for that; they come from typography, not from
 CV research:
@@ -122,7 +125,7 @@ Rows other than Belgium are conventions reported by career sites
 ([example](https://www.bliply.eu/blog/cv-conventions-across-europe)); check
 recent vacancies in your field. Discrimination on age and origin is a known
 problem in Belgium, and some agencies now forward anonymised CVs
-([Belga](https://www.belganewsagency.eu/temping-agency-accent-to-distribute-only-anonymous-cvs)).
+([The Brussels Times](https://www.brusselstimes.com/357920/only-anonymous-resumes-to-be-shared-by-employment-agency-accent)).
 When the norm leaves you a choice, leaving out photo and date of birth costs
 nothing. In the template, `photo=false` removes the photo and `\details{...}`
 holds whatever personal line you do want (driving licence, work permit).
@@ -142,7 +145,7 @@ a PAR statement (problem, action, result) and asks you to quantify the result
 where you can
 ([MIT UPOP](https://upop.mit.edu/wp-content/uploads/2024/02/UPOP_Resume_Guidelines.pdf)).
 Start with a strong verb and drop "responsible for" and "duties included"
-([Harvard](https://content.sph.harvard.edu/wwwhsph/sites/36/2016/06/Resume-Guide-June-2016.pdf)).
+([Boston University, College of Engineering](https://www.bu.edu/eng/files/2022/07/Better-Bullet-Points-for-Resumes.pdf)).
 Do not inflate; an interviewer will ask about every number
 ([MIT CommLab](https://mitcommlab.mit.edu/meche/commkit/cv-resume/)).
 
@@ -170,18 +173,21 @@ help:
 
 - **Signs of social skills.** 579 German HR managers chose between pairs of
   fictitious CVs. Next to grades, signals of social skills and of maturity
-  raised the chance of an interview invitation
-  ([Piopiunik et al., 2020](https://kops.uni-konstanz.de/entities/publication/b6466a0c-736f-460b-8531-9f31e1331b44/full),
+  (such as a longer internship) raised the chance of an interview. For
+  school leavers, volunteering was the strongest social signal; for
+  university graduates it was a team sport, as opposed to an individual one
+  ([Piopiunik et al., 2020](https://www.iza.org/publications/dp/11283),
   European Economic Review).
-- **Volunteering.** In a Belgian field experiment with fictitious
+- **Volunteering.** In a field experiment in Flanders with fictitious
   applications to real vacancies, candidates who mentioned volunteering got
-  about one third more interview invitations than identical candidates who
-  did not ([Baert & Vujić, 2018](https://doi.org/10.1007/s00148-017-0682-8),
+  about one third more interview invitations than candidates who did not
+  ([Baert & Vujić, 2018](https://www.iza.org/publications/dp/9649),
   Journal of Population Economics).
-- **Team sports.** In Sweden, applications that mentioned leisure sports got
-  about 2 percentage points more callbacks, mainly for men. The effect came
-  from sports such as football and golf, not from running or swimming, which
-  the author reads as a signal of social skills rather than fitness
+- **Sports you do with others.** In Sweden, men whose application mentioned
+  leisure sports got about 2 percentage points more callbacks. The effect
+  came mainly from sports such as football and golf, not from running or
+  swimming, which suggests that employers read it as a sign of social skills
+  rather than fitness
   ([Rooth, 2011](https://www.iza.org/publications/dp/4684), Labour Economics).
 
 What to do with this:
@@ -241,12 +247,12 @@ your CV. Add only what you can defend in an interview.
 
 ## 10. Sending it
 
-- **Proofread.** In an experiment with 445 recruiters, a CV with a few
-  spelling errors was 7.3 percentage points less likely to lead to an
-  interview, and one with many errors 18.5 points. Recruiters read the errors
+- **Proofread.** In an experiment with 445 recruiters in Flanders, a CV with
+  a few spelling errors was 7.3 percentage points less likely to lead to an
+  interview, and one full of errors 18.5 points. Recruiters read the errors
   as a sign of lower conscientiousness, social skills and mental ability
-  ([Sterkens et al., 2023](https://doi.org/10.1371/journal.pone.0283280), Ghent
-  University). Run a spell checker, run `tools/cv-lint.py`, and let one other
+  ([Sterkens et al., 2023](https://doi.org/10.1371/journal.pone.0283280), PLOS
+  ONE). Run a spell checker, run `tools/cv-lint.py`, and let one other
   person read it.
 - Send a PDF unless the employer asks for Word. Name it
   `Firstname-Lastname-CV.pdf`.
